@@ -1,0 +1,16 @@
+1.  YÜKLEME EKRANI:
+   Program ilk açıldığında kuyruklar boştur. Kullanıcının verilerin
+   yüklendiğini ve sistemin canlılığını görebilmesi için veriler bir anda
+   değil, belirli bloklar halinde ekrana yansıtılır.
+   - Başlangıçta tüm kutularda "bos" yazar.
+   - Veriler okundukça kutular dolmaya başlar ve sayılar güncellenir.
+   - Bu süreç, uzun verilerde de programın akıcı olmasını sağlar
+     
+     2. PERFORMANS :
+   Büyük veri setlerinde ekranın donmasını veya titremesini engellemek için
+   standart "cout" yerine "stringstream" (Tampon Bellek) yapısı
+   kullandım. Ekran her satırda değil, performans için optimize
+   edilmiş aralıklarla (her 50 satırda bir) güncellenir.
+
+   Ödevimi size atarken bin dosyamın içinde ve ana dizinde hocamızın ödev dosyasına koyduğu Data.txt vardır
+    Programım o Data.txt ye göre çalışacaktır bilginize.
